@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>BMC Café  Cars - المنيو</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap');
+
+    body {
+    font-family: 'Cairo', sans-serif;
+    background: #0e0e0e;
+    margin: 0;
+    padding: 0;
+    color: #eee;
+    line-height: -0.3;
+    }
+    header {
+      text-align: center;
+      background: linear-gradient(135deg,#111,#1c1c1c);
+      color: #d4af37;
+      padding: 30px 15px;
+      border-bottom: 2px solid #d4af37;
+    }
+    header img {
+      height: 100px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 5px 0;
+      font-weight: 800;
+      font-size: 2rem;
+    }
+    p {
+      margin: 0;
+      color: #ccc;
+    }
+    main {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    section {
+      margin-bottom: 50px;
+    }
+    section h2 {
+      font-size: 1.7rem;
+      color: #d4af37;
+      font-weight: 700;
+      margin-bottom: 20px;
+      text-align: center;
+      border-bottom: 2px solid #d4af37;
+      display: inline-block;
+      padding: 5px 15px;
+    }
+
+    /* الشبكة */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    /* الكروت */
+    .card {
+      background: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px rgba(212,175,55,0.4);
+    }
+    .card h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #fff;
+    }
+    .price {
+      margin-top: 10px;
+      color: #d4af37;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #111;
+      color: #bbb;
+      font-size: .95rem;
+      border-top: 2px solid #d4af37;
+    }
+    footer a {
+      color: #d4af37;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../../Downloads/1x/Artboard 1.png" target="_self"><img src="../../Downloads/1x/Artboard 1.png" alt="BMC Café &amp; Cars" width="100" height="97"></a>
+<h1>BMC Café  Cars</h1>
+    <p>المنيو الإلكتروني</p>
+  </header>
+
+  <main>
+    <!-- بيتزا -->
+    <section>
+      <h2>🍕 بيتزا</h2>
+      <div class="menu-grid">
+        <div class="card"><h3>بيتزا بالخضار والأجبان</h3><div class="price">40₪</div></div>
+        
+   
+        <div class="card"><h3>فينا</h3><div class="price">15₪</div></div>
+        <div class="card"><h3>جبنة صفراء</h3><div class="price">15₪</div></div>
+        <div class="card"><h3>زعتر</h3><div class="price">15₪</div></div>
+      </div>
+    </section>
+
+    <!-- حلويات غربية -->
+    <section>
+      <h2>🍰 حلويات غربية</h2>
+      <div class="menu-grid">
+        <div class="card"><h3>لقيمات نوتيلا</h3><div class="price">70₪</div></div>
+        <div class="card"><h3>مكس لقيمات وكريب</h3><div class="price">70₪</div></div>
+        <div class="card"><h3>كريب نوتيلا</h3><div class="price">70₪</div></div>
+        <div class="card"><h3>حلى نوتيلا</h3><div class="price">35₪</div></div>
+        <div class="card"><h3>كيك اليوم</h3><div class="price">30₪</div></div>
+        <div class="card"><h3>كيك موس شوكليت</h3><div class="price">25₪</div></div>
+      </div>
+    </section>
+
+    <!-- المشروبات الباردة -->
+    <section>
+      <h2>🥤 المشروبات الباردة</h2>
+      <div class="menu-grid">
+        <div class="card"><h3>مشروب BMC</h3><div class="price">15₪</div></div>
+        <div class="card"><h3>مانجا طبيعي</h3><div class="price">40₪</div></div>
+        <div class="card"><h3>شام طبيعي</h3><div class="price">17₪</div></div>
+        <div class="card"><h3>أناناس طبيعي</h3><div class="price">40₪</div></div>
+        <div class="card"><h3>جوافة طبيعي</h3><div class="price">40₪</div></div>
+        <div class="card"><h3>ليمون طبيعي</h3><div class="price">40₪</div></div>
+        <div class="card"><h3>ليمون ونعناع</h3><div class="price">40₪</div></div>
+        <div class="card"><h3>عصير عنب</h3><div class="price">15₪</div></div>
+        <div class="card"><h3>عصير مانجا</h3><div class="price">15₪</div></div>
+        <div class="card"><h3>آيس كوفي بالفانيلا</h3><div class="price">15₪</div></div>
+      </div>
+    </section>
+
+    <!-- المشروبات الساخنة -->
+    <section>
+      <h2>☕ المشروبات الساخنة</h2>
+      <div class="menu-grid">
+        <div class="card"><h3>قهوة تركي S</h3><div class="price">13₪</div></div>
+        <div class="card"><h3>قهوة تركي D</h3><div class="price">20₪</div></div>
+        <div class="card"><h3>إسبريسو S</h3><div class="price">13₪</div></div>
+        <div class="card"><h3>إسبريسو D</h3><div class="price">25₪</div></div>
+        <div class="card"><h3>شوكو نوتيلا</h3><div class="price">40₪</div></div>
+        <div class="card"><h3>شاي</h3><div class="price">13₪</div></div>
+        <div class="card"><h3>زهورات</h3><div class="price">13₪</div></div>
+        <div class="card"><h3>بابونج</h3><div class="price">13₪</div></div>
+        <div class="card"><h3>نسكافيه</h3><div class="price">13₪</div></div>
+        <div class="card"><h3>كابتشينو</h3><div class="price">15₪</div></div>
+        <div class="card"><h3>لاتيه</h3><div class="price">17₪</div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    غزة - تقاطع شارع الثلاثيني مع عمر المختار بجوار عمارة المسعود <br>
+    📞 <a href="tel:0569010530">0569010530</a> <br>
+    © جميع الحقوق محفوظة BMC Café  Cars
+  </footer>
+</body>
+</html>
